@@ -1,0 +1,4 @@
+sample_id,timestamp,sensor,value,threshold,status,unit,result,reason
+SAMPLE-9101,2026-02-01T08:00:00Z,voltage,42,60,open,V,OK,value 42 V is within threshold 60 V
+SAMPLE-9102,2026-02-01T09:00:00Z,voltage,500,60,open,V,INVALID,value 500 is outside the allowed range 0 to 100
+SAMPLE-9103,2026-02-01T10:00:00Z,pressure,30,50,closed,,INVALID,unknown sensor 'pressure'

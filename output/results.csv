@@ -1,0 +1,25 @@
+sample_id,timestamp,sensor,value,threshold,status,unit,result,reason
+SAMPLE-0001,2026-01-01T08:00:00Z,voltage,42,60,open,V,OK,value 42 V is within threshold 60 V
+SAMPLE-0002,2026-01-01T09:00:00Z,current,14,57,open,A,OK,value 14 A is within threshold 57 A
+SAMPLE-0003,2026-01-01T10:00:00Z,temperature,71,56,pending,degC,ALERT,value 71 degC exceeds threshold 56 degC
+SAMPLE-0004,2026-01-01T11:00:00Z,voltage,87,48,pending,V,ALERT,value 87 V exceeds threshold 48 V
+SAMPLE-0005,2026-01-01T12:00:00Z,temperature,17,48,closed,degC,OK,value 17 degC is within threshold 48 degC
+SAMPLE-0006,2026-01-01T13:00:00Z,temperature,25,57,closed,degC,OK,value 25 degC is within threshold 57 degC
+SAMPLE-0007,2026-01-01T14:00:00Z,temperature,82,59,pending,degC,ALERT,value 82 degC exceeds threshold 59 degC
+SAMPLE-0008,2026-01-01T15:00:00Z,current,59,42,pending,A,ALERT,value 59 A exceeds threshold 42 A
+SAMPLE-0009,2026-01-01T16:00:00Z,voltage,73,50,closed,V,ALERT,value 73 V exceeds threshold 50 V
+SAMPLE-0010,2026-01-01T17:00:00Z,current,22,40,closed,A,OK,value 22 A is within threshold 40 A
+SAMPLE-0011,2026-01-01T18:00:00Z,voltage,36,51,open,V,OK,value 36 V is within threshold 51 V
+SAMPLE-0012,2026-01-01T19:00:00Z,voltage,74,57,open,V,ALERT,value 74 V exceeds threshold 57 V
+SAMPLE-0013,2026-01-01T20:00:00Z,current,9,57,open,A,OK,value 9 A is within threshold 57 A
+SAMPLE-0014,2026-01-01T21:00:00Z,voltage,56,51,pending,V,ALERT,value 56 V exceeds threshold 51 V
+SAMPLE-0015,2026-01-01T22:00:00Z,temperature,73,40,pending,degC,ALERT,value 73 degC exceeds threshold 40 degC
+SAMPLE-0016,2026-01-01T23:00:00Z,voltage,19,54,pending,V,OK,value 19 V is within threshold 54 V
+SAMPLE-0017,2026-01-02T00:00:00Z,temperature,6,41,closed,degC,OK,value 6 degC is within threshold 41 degC
+SAMPLE-0018,2026-01-02T01:00:00Z,current,72,51,pending,A,ALERT,value 72 A exceeds threshold 51 A
+SAMPLE-0019,2026-01-02T02:00:00Z,temperature,54,53,closed,degC,ALERT,value 54 degC exceeds threshold 53 degC
+SAMPLE-0020,2026-01-02T03:00:00Z,voltage,26,52,closed,V,OK,value 26 V is within threshold 52 V
+SAMPLE-0021,2026-01-02T04:00:00Z,temperature,92,52,open,degC,ALERT,value 92 degC exceeds threshold 52 degC
+SAMPLE-0022,2026-01-02T05:00:00Z,current,35,50,pending,A,OK,value 35 A is within threshold 50 A
+SAMPLE-0023,2026-01-02T06:00:00Z,current,52,41,pending,A,ALERT,value 52 A exceeds threshold 41 A
+SAMPLE-0024,2026-01-02T07:00:00Z,temperature,85,52,pending,degC,ALERT,value 85 degC exceeds threshold 52 degC

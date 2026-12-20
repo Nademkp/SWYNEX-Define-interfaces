@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Total: 24 | OK: 11 | ALERT: 13 | INVALID: 0; exit code 0,Total: 24 | OK: 11 | ALERT: 13 | INVALID: 0; exit code 0,PASS,logs/T01.log
+T02,Missing or empty input,message "no samples found in input"; program stops; exit code 2; no output file,message "no samples found in input"; program stopped; exit code 2; no T02_results.csv created,PASS,logs/T02.log
+T03,Constraint violation,SAMPLE-9101 OK; SAMPLE-9102 INVALID (value out of range); SAMPLE-9103 INVALID (unknown sensor); Total: 3 | OK: 1 | ALERT: 0 | INVALID: 2; exit code 0,SAMPLE-9101 OK; SAMPLE-9102 INVALID (value out of range); SAMPLE-9103 INVALID (unknown sensor); Total: 3 | OK: 1 | ALERT: 0 | INVALID: 2; exit code 0,PASS,logs/T03.log
